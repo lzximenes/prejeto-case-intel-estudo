@@ -1,0 +1,1 @@
+# prejeto-case-intel-estudo
